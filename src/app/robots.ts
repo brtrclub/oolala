@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://oolala.co/sitemap.xml",
+    sitemap: "https://oolala.space/sitemap.xml",
   };
 }

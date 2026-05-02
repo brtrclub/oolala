@@ -11,12 +11,12 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebSite",
   name: "oolala",
-  url: "https://oolala.co",
+  url: "https://oolala.space",
   description:
     "Curated collection of the best landing pages in 2026. Screenshotted from the internet.",
   potentialAction: {
     "@type": "SearchAction",
-    target: "https://oolala.co/?q={search_term_string}",
+    target: "https://oolala.space/?q={search_term_string}",
     "query-input": "required name=search_term_string",
   },
 };
@@ -27,7 +27,7 @@ const collectionJsonLd = {
   name: "Best Landing Pages 2026",
   description:
     "A curated gallery of the best landing page designs from 2026, organized by industry, style, and design pattern.",
-  url: "https://oolala.co",
+  url: "https://oolala.space",
   numberOfItems: landingPages.length,
   hasPart: landingPages.map((page) => ({
     "@type": "CreativeWork",

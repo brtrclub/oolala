@@ -26,13 +26,13 @@ export const metadata: Metadata = {
     "screenshot design",
     "landing page ideas",
   ],
-  authors: [{ name: "oolala", url: "https://oolala.co" }],
+  authors: [{ name: "oolala", url: "https://oolala.space" }],
   creator: "oolala",
-  metadataBase: new URL("https://oolala.co"),
+  metadataBase: new URL("https://oolala.space"),
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://oolala.co",
+    url: "https://oolala.space",
     siteName: "oolala",
     title: "oolala — best landing page inspiration 2026",
     description:
@@ -65,7 +65,7 @@ export const metadata: Metadata = {
     },
   },
   alternates: {
-    canonical: "https://oolala.co",
+    canonical: "https://oolala.space",
   },
 };
 
