@@ -12,7 +12,10 @@
       "Bash(npx cloudinary-cli:*)",
       "Bash(npm list:*)",
       "Bash(curl:*)",
-      "Bash(ls:*)"
+      "Bash(ls:*)",
+      "Bash(vercel --yes)",
+      "Bash(vercel domains:*)",
+      "Bash(vercel certs:*)"
     ]
   }
 }
