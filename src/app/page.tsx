@@ -1,65 +1,129 @@
-import Image from "next/image";
+"use client";
+
+import { useState } from "react";
+import { landingPages } from "@/lib/data";
+import { PortfolioGrid } from "@/components/portfolio-grid";
+import { Navbar } from "@/components/navbar";
+import { ScreenshotOverlay } from "@/components/screenshot-overlay";
+import Script from "next/script";
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: "oolala",
+  url: "https://oolala.co",
+  description:
+    "Curated collection of the best landing pages in 2026. Screenshotted from the internet.",
+  potentialAction: {
+    "@type": "SearchAction",
+    target: "https://oolala.co/?q={search_term_string}",
+    "query-input": "required name=search_term_string",
+  },
+};
+
+const collectionJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  name: "Best Landing Pages 2026",
+  description:
+    "A curated gallery of the best landing page designs from 2026, organized by industry, style, and design pattern.",
+  url: "https://oolala.co",
+  numberOfItems: landingPages.length,
+  hasPart: landingPages.map((page) => ({
+    "@type": "CreativeWork",
+    name: page.title,
+    creator: { "@type": "Organization", name: page.client },
+    url: page.clientUrl,
+    keywords: page.tags.join(", "),
+  })),
+};
 
 export default function Home() {
+  const [searchQuery, setSearchQuery] = useState("");
+  const [screenshotActive, setScreenshotActive] = useState(false);
+
+  const triggerScreenshot = () => {
+    setScreenshotActive(true);
+    setTimeout(() => setScreenshotActive(false), 1500);
+  };
+
+  const filtered = searchQuery
+    ? landingPages.filter((item) => {
+        const q = searchQuery.toLowerCase();
+        return (
+          item.title.toLowerCase().includes(q) ||
+          item.client.toLowerCase().includes(q) ||
+          item.category.toLowerCase().includes(q) ||
+          item.tags.some((t) => t.toLowerCase().includes(q)) ||
+          item.sections?.some((s) => s.label.toLowerCase().includes(q)) ||
+          item.notes?.toLowerCase().includes(q)
+        );
+      })
+    : landingPages;
+
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <>
+      <Script
+        id="website-jsonld"
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
+      <Script
+        id="collection-jsonld"
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionJsonLd) }}
+      />
+
+      <ScreenshotOverlay active={screenshotActive} />
+      <Navbar onSearch={setSearchQuery} onScreenshot={triggerScreenshot} />
+
+      {/* Hero */}
+      <section className="flex flex-col items-center text-center px-6 py-24 lg:py-32">
+        <h1 className="text-6xl sm:text-7xl lg:text-8xl xl:text-9xl font-bold tracking-tight leading-[0.95]">
+          internet
+          <br />
+          taste club
+          <span className="text-accent text-xl sm:text-2xl align-top ml-1">&#x2510;</span>
+        </h1>
+
+        <h2 className="sr-only">Best Landing Page Inspiration 2026 — Curated Design Gallery</h2>
+
+        <p className="mt-6 text-sm text-muted leading-relaxed">
+          curated, not generated.
+          <br />
+          good taste only.
+        </p>
+
+        <button
+          onClick={triggerScreenshot}
+          className="mt-8 flex items-center gap-2 bg-accent text-background px-5 py-2.5 text-sm font-medium hover:bg-accent/90 transition-colors"
+        >
+          <span>+</span>
+          <span>screenshot something</span>
+        </button>
+
+        {/* Members */}
+        <div className="mt-12 flex items-center gap-3">
+          <div className="flex -space-x-2">
+            {[1, 2, 3].map((i) => (
+              <div
+                key={i}
+                className="w-7 h-7 rounded-full bg-surface-light border-2 border-background"
+              />
+            ))}
+          </div>
+          <div className="text-xs text-muted text-left">
+            <span className="text-foreground font-medium">2,943</span> members
+            <br />
+            curating taste together
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
+      </section>
+
+      {/* Grid */}
+      <main id="grid" className="px-6 sm:px-10 lg:px-16 pb-16 scroll-mt-16">
+        <PortfolioGrid items={filtered} />
       </main>
-    </div>
+    </>
   );
 }

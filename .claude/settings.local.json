@@ -1,7 +1,18 @@
 {
   "permissions": {
     "allow": [
-      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --yes)"
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --yes)",
+      "Bash(npx next:*)",
+      "Bash(node:*)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000)",
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "Bash(cp \"C:/Users/vasu/Downloads/ChatGPT Image May 2, 2026, 02_58_19 AM.png\" C:/Users/vasu/Documents/oolala/public/oo-icon.png)",
+      "Bash(cp \"C:/Users/vasu/Downloads/bc34f1f3-7c73-4f3c-b029-aa4cda2f0e52.png\" C:/Users/vasu/Documents/oolala/public/oolala-brand.png)",
+      "Bash(npx cloudinary-cli:*)",
+      "Bash(npm list:*)",
+      "Bash(curl:*)",
+      "Bash(ls:*)"
     ]
   }
 }
