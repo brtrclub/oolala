@@ -124,6 +124,17 @@ export default function Home() {
       <main id="grid" className="px-6 sm:px-10 lg:px-16 pb-16 scroll-mt-16">
         <PortfolioGrid items={filtered} />
       </main>
+
+      <footer className="border-t border-surface-light mx-6 sm:mx-10 lg:mx-16 mt-16 py-20 flex flex-col items-center gap-4">
+        <div className="flex items-center gap-3">
+          <div className="w-2 h-2 bg-accent animate-pulse" />
+          <p className="text-lg sm:text-xl font-bold text-foreground">
+            new screenshots every 2 days
+          </p>
+          <div className="w-2 h-2 bg-accent animate-pulse" />
+        </div>
+        <p className="text-xs text-muted">curated. not generated.</p>
+      </footer>
     </>
   );
 }
