@@ -11,25 +11,29 @@ https://oolala.space
 ## Purpose
 Landing page inspiration for designers, developers, and founders. Browse by industry, style, design pattern, and visual language.
 
-## Content
-- Full-page screenshots of landing pages
-- Section-by-section breakdowns
-- Color palettes extracted from each page
-- Tags: industry, style, visual language, design patterns
-- "Notes to AI" — prompts to recreate similar landing pages using Claude or other AI tools
-- Claude starter code templates available for purchase (₹2,499)
+## Pages
+
+### Best Landing Pages 2026 (/)
+Full-page screenshots of landing pages with section-by-section breakdowns, color palettes, tags, and "Notes to AI" prompts.
+
+### Best One-Liners 2026 (/one-liners)
+Curated collection of the best one-liners from landing pages. Each entry includes the original line, a reusable template, and reusability notes. Organized by section type: Hero, Testimonial, CTA, Stats, Feature, Demo.
+
+### Best Sections 2026 (/sections)
+Screenshots of standout website sections that are unique in design or value. Each entry includes the section image, source, section type, and why it stands out.
 
 ## Categories
-InsurTech, AI Infra, AI Tools, Consumer, Enterprise, B2B SaaS
+InsurTech, AI Infra, AI Tools, Consumer, Enterprise, B2B SaaS, Career Tech
 
 ## Tags
-Cinematic, Emotional, Illustration, Design, Dark Mode, Playful, Microanimation, Founder Letter, Product Film, Copywriting, Closing CTA, Beta Launch, Founder Led, 3D, Technical, Craft, Warm, Voice
+Cinematic, Emotional, Illustration, Design, Dark Mode, Playful, Microanimation, Founder Letter, Product Film, Copywriting, Closing CTA, Beta Launch, Founder Led, 3D, Technical, Craft, Warm, Voice, Gen Z, Bold Typography, Photography
 
 ## How to use
 1. Browse or search by tag, section label, or keyword
 2. Click any card to see the full screenshot + breakdown
 3. Use the "Notes to AI" section as a prompt to build something similar
-4. Purchase claude starter code for a ready-to-use template
+4. Browse one-liners for reusable copywriting templates
+5. Browse sections for unique design patterns worth stealing
 
 ## Contact
 https://oolala.space

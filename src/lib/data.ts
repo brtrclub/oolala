@@ -247,4 +247,49 @@ export const landingPages: LandingPage[] = [
 • Resources section shows thought leadership, not just product
 • Trustworthy, professional, results-focused, slightly bold`,
   },
+  {
+    id: "handshake-01",
+    title: "Show Up, Get Hired",
+    client: "Handshake",
+    clientUrl: "https://joinhandshake.com",
+    category: "Career Tech",
+    thumbnail:
+      "https://res.cloudinary.com/dkdmhkfey/image/upload/w_1920,h_1080,c_crop,g_north,q_90/oolala/handshake-landing.jpg",
+    fullImage:
+      "https://res.cloudinary.com/dkdmhkfey/image/upload/q_90/oolala/handshake-landing.jpg",
+    tags: ["Career Tech", "Gen Z", "Consumer", "Playful", "Bold Typography", "Photography", "Closing CTA", "Copywriting", "Design"],
+    colors: ["#1A1A1A", "#D4E94E", "#C4B5F5", "#F5F0E0", "#FFFFFF"],
+    sections: [
+      { label: "Hero + Photography", description: "Real student photo in ivy/greenery. Bold condensed headline. Feels physical, not digital." },
+      { label: "Sign-Up Bar", description: "Inline email input below hero. Immediate action, no scroll needed." },
+      { label: "Marquee Logo Strip", description: "NVIDIA, Spotify, Meta, Google, Salesforce, Morgan Stanley. Company names + job titles scrolling. Overwhelming breadth." },
+      { label: "How It Works", description: "Three phone mockups: Explore, Feed, Events. Product shown in context, not flat." },
+      { label: "Get the App CTA", description: "Lime pill button. Simple, clear, mobile-first." },
+      { label: "Testimonials", description: "Lavender bg, real student photos, direct quotes with name/university/class year. Authentic, not corporate." },
+      { label: "Closing CTA", description: "'START BUILDING YOUR FUTURE' in bold condensed type. Email input + floating phone/stickers. Energetic, gen-z native." },
+      { label: "Footer", description: "Dark bg, 'The career network for the AI economy', app store badges, full nav links, oversized wordmark." },
+    ],
+    notes: `• Bold, youth-focused landing page that feels energetic, modern, and culturally relevant
+• Oversized condensed typography, headlines feel like posters not webpages
+• Editorial-inspired layout with asymmetrical composition and dynamic spacing
+• Bright accent colors: lime green (#D4E94E), lavender (#C4B5F5), deep teal, high contrast
+• Dark charcoal/black base lets accent colors punch hard
+• Real photography of young people: candid, active, expressive moments, not stock
+• Ivy/greenery in hero creates physical, campus-like atmosphere
+• Minimal illustrations, photography carries the visual weight
+• Large typography blocks mixed with clean product areas
+• Scrolling marquee of company names + job roles as social proof, overwhelming breadth
+• Phone mockups shown at angle with depth, rounded cards, mobile-first treatment
+• UI is simple and secondary to the brand energy, minimal decoration
+• Lavender/purple section for testimonials breaks the dark/lime rhythm
+• Student testimonials with real names, universities, class years, authentic not corporate
+• Lime-yellow used for CTAs, highlights, active states
+• Closing CTA has floating 3D phone + sticker elements, playful energy
+• Oversized wordmark in footer is a brand statement, not navigation
+• Heavy condensed sans-serif with bold hierarchy, poster-grade display type
+• Email sign-up appears twice (hero + closing), low friction
+• Gen-Z voice: direct, confident, no corporate fluff
+• Overall feel: youthful, confident, social, forward-moving, energetic but intentional
+• Career platform that feels like a social network, not a job board`,
+  },
 ];

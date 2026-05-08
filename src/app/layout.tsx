@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
+import { SideCTA } from "@/components/side-cta";
 import "./globals.css";
 
 const inter = Inter({
@@ -79,7 +80,10 @@ export default function RootLayout({
       <head>
         <link rel="apple-touch-icon" href="/apple-icon.png" />
       </head>
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        {children}
+        <SideCTA />
+      </body>
     </html>
   );
 }

@@ -21,6 +21,18 @@ export function Navbar({
         >
           best landing pages 2026
         </a>
+        <a
+          href="/one-liners"
+          className="text-muted text-sm hover:text-foreground transition-colors hidden sm:block"
+        >
+          best one-liners 2026
+        </a>
+        <a
+          href="/sections"
+          className="text-muted text-sm hover:text-foreground transition-colors hidden sm:block"
+        >
+          best sections 2026
+        </a>
       </div>
 
       {/* Right: Search + Screenshot */}
